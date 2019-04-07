@@ -1,4 +1,5 @@
 # hassioGetTemp
+## Training exemple
 
 ```yaml
 il fait chaud dans la [salle de bain ?](entitie)
