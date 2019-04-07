@@ -39,4 +39,5 @@ dehors, a l'exterieur, sur la terrasse, sur le balcon, en ville
 on, Alume, démare
 off, eteint, éteint, arrète, stop
 auto, automatique
+manu, manuel
 ```
