@@ -1,3 +1,6 @@
+# HassOpenCover:
+## Training exemple
+```yaml
 règle la température du thermostat sur [10](temp)°
 règle la température du thermostat à [10](temp)°
 Règle la température du thermostat du [salon](entities) sur [30°C](temp)
@@ -86,3 +89,4 @@ met la chaudière du [salon](entities) a [25°C](temp)
 met la chaudière de l'[entrée](entities) a [25°C](temp)
 met la chaudière à [25 degrès](temp)
 met la chaudière sur [25 degrès](temp)
+```
